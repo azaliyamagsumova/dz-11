@@ -1,3 +1,7 @@
 <Solution>
-  <Project Path="dz-11/dz-11.csproj" />
+  <Project Path="BankLibrary/BankLibrary.csproj" />
+  <Project Path="BankUnitTest/BankUnitTest.csproj" />
+  <Project Path="BuildingLibrary/BuildingLibrary.csproj" />
+  <Project Path="RationalNumbers/RationalNumbers.csproj" />
+  <Project Path="tumakov lab\tumakov lab.csproj" />
 </Solution>

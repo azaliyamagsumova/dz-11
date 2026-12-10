@@ -5,6 +5,17 @@
         <RootNamespace>dz_11</RootNamespace>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <OutputType>Exe</OutputType>
     </PropertyGroup>
+
+    <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+        <DefineConstants>$(DefineConstants);DEBUG_ACCOUNT</DefineConstants>
+    </PropertyGroup>
+    
+    <ItemGroup>
+      <ProjectReference Include="..\BankLibrary\BankLibrary.csproj" />
+      <ProjectReference Include="..\BuildingLibrary\BuildingLibrary.csproj" />
+      <ProjectReference Include="..\RationalNumbers\RationalNumbers.csproj" />
+    </ItemGroup>
 
 </Project>

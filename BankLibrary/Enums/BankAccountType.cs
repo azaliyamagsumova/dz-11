@@ -1,6 +1,7 @@
-namespace BankLibrary.Enums;
+namespace BankLibrary;
 
 public enum BankAccountType
 {
-    
+    Текущий,
+    Сберегательный
 }
