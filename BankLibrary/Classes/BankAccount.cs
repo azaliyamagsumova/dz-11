@@ -7,7 +7,7 @@ public class BankAccount : IDisposable
     private static int _nextAccountNumber = 1;
 
     private Queue<BankTransaction> _transactions = new Queue<BankTransaction>();
-
+    
     public int AccountNumber { get; }
     public decimal Balance { get; set; }
     public BankAccountType AccountType { get; }
