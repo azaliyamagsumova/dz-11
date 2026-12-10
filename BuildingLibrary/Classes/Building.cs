@@ -8,7 +8,7 @@ namespace BuildingLibrary
         private double _height;
         private int _floorCount;
         private int _apartmentCount;
-        private int _entranceCount;
+        private int _entranceCount; 
         
         public double Height
         {

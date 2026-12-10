@@ -9,7 +9,7 @@ public class DeveloperInfoAttribute : Attribute
     public DeveloperInfoAttribute(string developerName)
     {
         DeveloperName = developerName;
-    }
+    } 
     
     public DeveloperInfoAttribute(string developerName, string developmentDate)
     {

@@ -11,7 +11,7 @@ public class RationalNumber
         if (denominator == 0)
             throw new ArgumentException("Знаменатель не может быть равен нулю");
         
-        if (denominator < 0)
+        if (denominator < 0) 
         {
             numerator = -numerator;
             denominator = -denominator;

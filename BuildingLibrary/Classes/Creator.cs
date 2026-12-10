@@ -13,7 +13,7 @@ public class Creator
     /// <summary>
     /// Создает здание с параметрами по умолчанию
     /// </summary>
-    public static int CreateBuilding()
+    public static int CreateBuilding() 
     {
         Building building = new Building
         {

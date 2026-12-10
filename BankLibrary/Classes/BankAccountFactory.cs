@@ -64,7 +64,7 @@ public class BankAccountFactory
         {
             account.PrintBankAccount();
         }
-    }    
+    }     
     /// <summary>
     /// Закрывает счет по его номеру, предварительно записав операции в файл
     /// </summary>

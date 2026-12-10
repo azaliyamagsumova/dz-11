@@ -10,7 +10,7 @@ public class Buildings
         {
             return _buildings[index];
         }
-        set 
+        set  
         {
             _buildings[index] = value;
         }

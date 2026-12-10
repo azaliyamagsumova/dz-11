@@ -10,5 +10,5 @@ public class DevelopInfoAttribute : Attribute
     {
         DeveloperName = developerName;
         OrganizationName = organizationName;
-    }
+    } 
 }

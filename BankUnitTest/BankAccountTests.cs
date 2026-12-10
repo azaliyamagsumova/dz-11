@@ -11,7 +11,7 @@ public class BankAccountTests
         int accountNumber = factory.CreateAccount(100m);
         BankAccount account = factory.GetAccount(accountNumber);
 
-        account.Deposit(50m);
+        account.Deposit(50m); 
 
         Assert.That(account.Balance, Is.EqualTo(150m));
     }

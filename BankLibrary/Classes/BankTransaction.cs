@@ -5,7 +5,7 @@ public class BankTransaction
     public DateTime DateTransaction { get; }
     public decimal Amount { get;  }
     
-
+ 
     /// <summary>
     /// Создает банковскую операцию
     /// </summary>

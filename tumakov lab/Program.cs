@@ -16,7 +16,7 @@ class Program
         account.Holder = "Азалия";
         account.DumpToScreen();
         
-        account.Deposit(500);
+        account.Deposit(500); 
         account.Withdraw(200);
         account.Deposit(300);
 
